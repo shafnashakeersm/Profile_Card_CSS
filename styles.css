@@ -1,0 +1,192 @@
+
+*::before,
+*::after {
+  box-sizing: border-box; /* property demonstrated */
+  margin: 0;
+  padding: 0;
+}
+
+/* Page layout */
+body {
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #eef2f7 0%, #ffffff 100%); 
+  color: #14202b;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+/* center container using display */
+.page {
+  width: 100%;
+  max-width: 420px; 
+}
+
+/* Card container */
+.profile-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 14px; 
+  padding: 92px 26px 22px 26px;
+  box-shadow: 0 10px 30px rgba(12, 40, 60, 0.12); 
+  border: 1px solid rgba(20,32,43,0.06); 
+  overflow: hidden; 
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+/* Hover transform */
+.profile-card:hover {
+  transform: translateY(-6px) scale(1.01); 
+  box-shadow: 0 20px 40px rgba(12,40,60,0.14);
+  cursor: default; 
+}
+
+
+
+/* Photo wrapper: positions the image overlapping the card */
+.photo-wrap {
+  position: absolute;
+  top: -98px;
+  left: 50%;
+  transform: translateX(-50%); 
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f7f9fc, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 6px solid #fff;
+  box-shadow: 0 8px 20px rgba(8, 30, 50, 0.08);
+  overflow: hidden;
+}
+
+/* Photo (img) */
+.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* object-fit */
+  border-radius: 50%;
+  transition: transform 300ms ease, opacity 300ms ease;
+}
+
+/* subtle hover on photo */
+.profile-card:hover .photo {
+  transform: scale(1.03);
+  opacity: 0.98; 
+}
+
+/* Header */
+.card-header {
+  text-align: center; 
+  margin-top: 18px; 
+  margin-bottom: 12px;
+}
+
+.name {
+  font-family: "Playfair Display", "Poppins", serif;
+  font-size: 20px; 
+  font-weight: 600;
+  letter-spacing: 0.2px; 
+  margin-bottom: 6px;
+}
+
+.job {
+  font-size: 13px;
+  color: #6b7a86;
+  font-weight: 400;
+}
+
+/* Body */
+.card-body {
+  padding: 12px 6px;
+}
+
+.description {
+  font-size: 14px;
+  color: #2b3d47;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Stats: use flexbox */
+.stats {
+  list-style: none; 
+  display: flex; 
+  gap: 14px; 
+  justify-content: center; 
+  align-items: center; 
+  margin-bottom: 16px;
+}
+
+.stats li {
+  min-width: 64px; 
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.stats span {
+  display: block;
+  font-size: 12px;
+  color: #6b7a86;
+  margin-top: 4px;
+}
+
+/* Footer & Buttons */
+.card-footer {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.btn {
+
+  border: 0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+/* Primary button */
+.follow {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  color: white;
+  box-shadow: 0 8px 18px rgba(50,100,200,0.12);
+}
+
+/* Secondary button */
+.message {
+  background: transparent;
+  color: #155e75;
+  border: 1px solid rgba(21,94,117,0.12);
+}
+
+
+.btn:focus {
+  outline: 3px solid rgba(59,130,246,0.18); /* outline */
+  outline-offset: 2px; /* outline-offset */
+}
+
+
+  .photo-wrap {
+    width: 136px;
+    height: 136px;
+    top: -44px;
+  }
+
